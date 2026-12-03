@@ -36,6 +36,7 @@ const PUBLISHER_MAP = {
  */
 const OPEN_GRADE_SEMESTERS = new Set([
     'G3_S2',
+    'G4_S1',
     'G4_S2',
     'G5_S2',
     'G6_S2',

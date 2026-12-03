@@ -1,7 +1,7 @@
 # 📋 Eidos 專案發展紀錄
 
-`last_updated`: 2026-07-22
-`updated_by`: Claude Code (claude-opus-4-8)（pj_sync：JOB-282 結案——五下國語4課BIAS重鑄，106題全過雙盲；意外揭露3課87題內容與課文脫鉤）
+`last_updated`: 2026-12-02 14:32
+`updated_by`: Antigravity (Gemini 4 Neon)（JOB-283/284/285 結案——四上國語 36 課從考古題轉檔、KL3/KL4 建置、1,080 題重建到 100% 跨模型雙盲 QL4 並開放 G4_S1 上架）
 
 ---
 
@@ -29,6 +29,16 @@
 ## 二、近期重大變動彙整 (Job Changelog)
 
 > 此區由 `/pj_sync` 觸發，掃描 `jobs/` 派工單歸納近期改動。
+
+### 2026-12-02
+| JOB | 簡述 | 狀態 |
+|:--|:--|:--|
+| JOB-288 | **四上自然 12 單元跨模型雙盲驗證與上架同步（question_verify+engineering）** 🎯：3 組獨立 `gemini-flash` 代理對 JOB-287 產出之 480 題進行 100% 跨模型獨立雙盲，實測 **480/480 Match（100.00%）**、0 Mismatch；全數回寫升 **QL4**（康軒 CQI 9.03／翰林 9.03／南一 9.18）。同步更新 `libraryStats.json` 與前台 376 檔題庫鏡像，全站 `tsc` 0 error、`vitest` 28/28 passed、`vite build` 成功。見 `jobs/JOB-288-Report.md` | 🟢 DONE |
+| JOB-287 | **四上自然 12 單元全量出題與品質閘門（question_prod）** 🎯：依 JOB-286 24 份 KL4 雙檔，3 組代理平行產出康軒／翰林／南一各 4 單元 × 40 題 = **480 題**全新題庫並重建三版本 manifest（徹底勘誤舊版翰林 L3/L4 重複與南一缺水域單元）。官方 `evaluate_question_quality.js` 實測 **12/12 單元 QL3**、0 單元 BIAS（總 BIAS 5.42%）、0 BROKEN。見 `jobs/JOB-287-Report.md` | 🟢 DONE |
+| JOB-286 | **四上自然 KL3 總綱與 12 單元 KL4 雙檔研究建置（research）** 🎯：自 Google Drive 下載 331 份四上自然原始檔轉出 164 份 MD（93 份純文字橫排考卷對 12/12 單元 100% 命中），由 111～113 學年度實證考卷核實現行單元結構，建置 `KL3_四上_自然_研究總綱.md` 與三版本 12 單元 × 2 檔 = **24 份 KL4 正式檔**（獨立驗收 24/24 通過，0 errors）。見 `jobs/JOB-286-Report.md` | 🟢 DONE |
+| JOB-285 | **四上國語 36 課跨模型雙盲驗證與開放 `G4_S1` 上架（question_verify+engineering）** 🎯：6 組獨立 `gemini-flash` 代理對 JOB-284 產出之 1,080 題（剝離答案）進行 100% 全覆蓋跨模型雙盲，實測 **1,080/1,080 Match（100.00%）**、0 Mismatch；全數回寫升 **QL4**（康軒 CQI 9.02／翰林 9.05／南一 8.91）。於 `generate_library_stats.js` 開放 `G4_S1`、重生成 `libraryStats.json` 與同步前台 376 檔題庫鏡像；全站 `tsc --noEmit` 0 error、`vitest` 28/28 passed、`vite build` 成功。見 `jobs/JOB-285-Report.md` | 🟢 DONE |
+| JOB-284 | **四上國語 36 課全量出題與品質閘門（question_prod）** 🎯：依 JOB-283 72 份 KL4 雙檔，6 組代理平行產出康軒／翰林／南一各 12 課 × 30 題 = **1,080 題**全新題庫並重建三版本 manifest（徹底修正舊版康軒 L2 與南一 11 課錯位）。官方 `evaluate_question_quality.js` 實測 **36/36 課 QL3（未盲測上限）**、0 課 BIAS（總 BIAS 3.98%、最高單課 13.3%）、欄位檢查 0 errors。見 `jobs/JOB-284-Report.md` | 🟢 DONE |
+| JOB-283 | **四上國語 KL3 總綱更新與 36 課 KL4 雙檔建置（research）** 🎯：自 Google Drive 下載 326 份四上國語原始檔並轉出 161 份 MD（131 份純文字乾淨考卷對 36/36 課 100% 命中），結合 `KL3_國語_研究進度_課文與索引.md` 36 課課文全文，更新 `KL3_四上_國語_研究總綱.md` v2.0 並建置三版本 36 課 × 2 檔 = **72 份 KL4 正式檔**（獨立腳本驗收 36/36 通過，0 errors）。見 `jobs/JOB-283-Report.md` | 🟢 DONE |
 
 ### 2026-07-22
 | JOB | 簡述 | 狀態 |
