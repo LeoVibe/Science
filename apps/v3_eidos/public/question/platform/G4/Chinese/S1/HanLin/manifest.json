@@ -1,88 +1,119 @@
 {
-  "publisher": "HanLin",
+  "id": "G4_S1_CHI_HANLIN",
+  "publisher": "HANLIN",
   "grade": "G4",
   "semester": "S1",
-  "subject": "Chinese",
+  "subject": "CHI",
+  "last_updated": "2026-12-02 14:30",
+  "updated_by": "Antigravity (Gemini 4 Neon)",
   "items": [
-    {
-      "id": "L10",
-      "title": "海中的熱帶雨林",
-      "file": "L10_海中的熱帶雨林.json",
-      "count": 1
-    },
-    {
-      "id": "L11",
-      "title": "美食島",
-      "file": "L11_美食島.json",
-      "count": 1
-    },
-    {
-      "id": "L12",
-      "title": "寧靜的音樂會",
-      "file": "L12_寧靜的音樂會.json",
-      "count": 1
-    },
     {
       "id": "L1",
       "title": "美麗島",
-      "file": "L1_美麗島.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L1.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.0
     },
     {
       "id": "L2",
       "title": "請到我的家鄉來",
-      "file": "L2_請到我的家鄉來.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L2.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.0
     },
     {
       "id": "L3",
       "title": "鏡頭下的家鄉",
-      "file": "L3_鏡頭下的家鄉.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L3.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.05
     },
     {
       "id": "L4",
       "title": "飛行夢",
-      "file": "L4_飛行夢.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L4.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.07
     },
     {
       "id": "L5",
       "title": "月光下",
-      "file": "L5_月光下.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L5.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.07
     },
     {
       "id": "L6",
       "title": "又遠又近的月亮",
-      "file": "L6_又遠又近的月亮.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L6.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.0
     },
     {
       "id": "L7",
       "title": "松鼠先生的麵包",
-      "file": "L7_松鼠先生的麵包.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L7.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.13
     },
     {
       "id": "L8",
       "title": "平凡的大俠",
-      "file": "L8_平凡的大俠.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L8.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.13
     },
     {
       "id": "L9",
       "title": "王子折箭",
-      "file": "L9_王子折箭.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L9.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.87
+    },
+    {
+      "id": "L10",
+      "title": "海中的熱帶雨林",
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L10.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.07
+    },
+    {
+      "id": "L11",
+      "title": "美食島",
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L11.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.1
+    },
+    {
+      "id": "L12",
+      "title": "寧靜的音樂會",
+      "theme": "",
+      "file": "G4_S1_CHI_HANLIN_L12.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.08
     }
-  ],
-  "moduleMetaData": {
-    "status": "enabled",
-    "quality": {
-      "depthScore": 9,
-      "accuracyScore": 9.5,
-      "isVerified": true
-    }
-  }
+  ]
 }

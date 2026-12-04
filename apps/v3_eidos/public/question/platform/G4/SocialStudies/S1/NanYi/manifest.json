@@ -1,52 +1,65 @@
 {
-  "publisher": "NanYi",
+  "id": "G4_S1_SOC_NANYI",
+  "publisher": "NANYI",
   "grade": "G4",
   "semester": "S1",
-  "subject": "SocialStudies",
+  "subject": "SOC",
+  "last_updated": "2026-12-03 21:37",
+  "updated_by": "Antigravity (Gemini 4 Neon)",
   "items": [
     {
       "id": "L1",
-      "title": "家鄉的地形與環境",
-      "file": "L1_家鄉的地形與環境.json",
-      "count": 1
+      "title": "地圖與家鄉的探索",
+      "theme": "",
+      "file": "G4_S1_SOC_NANYI_L1.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.07
     },
     {
       "id": "L2",
-      "title": "家鄉的氣候與河川",
-      "file": "L2_家鄉的氣候與河川.json",
-      "count": 1
+      "title": "家鄉的交通與運輸",
+      "theme": "",
+      "file": "G4_S1_SOC_NANYI_L2.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.98
     },
     {
       "id": "L3",
-      "title": "家鄉的人口與生活",
-      "file": "L3_家鄉的人口與生活.json",
-      "count": 1
+      "title": "家鄉的通訊與資訊生活",
+      "theme": "",
+      "file": "G4_S1_SOC_NANYI_L3.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.15
     },
     {
       "id": "L4",
-      "title": "家鄉的產業與特色",
-      "file": "L4_家鄉的產業與特色.json",
-      "count": 1
+      "title": "家鄉的傳統節慶與祭典",
+      "theme": "",
+      "file": "G4_S1_SOC_NANYI_L4.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.15
     },
     {
       "id": "L5",
-      "title": "家鄉的節慶與禮俗",
-      "file": "L5_家鄉的節慶與禮俗.json",
-      "count": 1
+      "title": "家鄉的現代節慶與多元文化",
+      "theme": "",
+      "file": "G4_S1_SOC_NANYI_L5.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.15
     },
     {
       "id": "L6",
-      "title": "家鄉故事導覽員",
-      "file": "L6_家鄉故事導覽員.json",
-      "count": 1
+      "title": "家鄉的機構與服務",
+      "theme": "",
+      "file": "G4_S1_SOC_NANYI_L6.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.15
     }
-  ],
-  "moduleMetaData": {
-    "status": "enabled",
-    "quality": {
-      "depthScore": 9,
-      "accuracyScore": 9.5,
-      "isVerified": true
-    }
-  }
+  ]
 }

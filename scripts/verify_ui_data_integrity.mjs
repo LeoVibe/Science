@@ -33,7 +33,7 @@ const includeAll = args.has('--all'); // 預設只掃開放範圍（G3-G6 S2）�
 const publishableOnly = !args.has('--include-unpublishable'); // 預設只掃 is_publishable !== false 的題目
 
 // 開放範圍與 apps/v3_eidos/public/data/libraryStats.json 的 OPEN_GRADE_SEMESTERS 對齊
-const OPEN_GRADE_SEMESTERS = new Set(['G3_S2', 'G4_S2', 'G5_S2', 'G6_S2']);
+const OPEN_GRADE_SEMESTERS = new Set(['G3_S2', 'G4_S1', 'G4_S2', 'G5_S2', 'G6_S2']);
 
 /** 依檔案路徑判斷是否位於開放範圍（例：question/platform/G3/Chinese/S2/... → G3_S2） */
 function isInOpenRange(filePath) {
@@ -95,7 +95,7 @@ const stats = { files: 0, questions: 0, int1: 0, int2: 0, int3: 0, int4: 0, int5
 const allFiles = walkQuestionJsonFiles(QUESTION_ROOT);
 const files = includeAll ? allFiles : allFiles.filter(isInOpenRange);
 const skipped = allFiles.length - files.length;
-console.log(`掃描範圍：${includeAll ? '全站（含 S1 歷史快照）' : '開放範圍（G3-G6 × S2）'}；${publishableOnly ? '僅檢查 is_publishable !== false 的題目' : '含所有題目'}`);
+console.log(`掃描範圍：${includeAll ? '全站（含所有 S1 歷史快照）' : '開放範圍（G3-G6 S2 + G4 S1）'}；${publishableOnly ? '僅檢查 is_publishable !== false 的題目' : '含所有題目'}`);
 if (skipped > 0) console.log(`略過非開放範圍：${skipped} 檔`);
 for (const file of files) {
     stats.files++;

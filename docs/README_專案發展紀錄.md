@@ -1,7 +1,7 @@
 # 📋 Eidos 專案發展紀錄
 
-`last_updated`: 2026-12-02 14:32
-`updated_by`: Antigravity (Gemini 4 Neon)（JOB-283/284/285 結案——四上國語 36 課從考古題轉檔、KL3/KL4 建置、1,080 題重建到 100% 跨模型雙盲 QL4 並開放 G4_S1 上架）
+`last_updated`: 2026-12-03 21:38
+`updated_by`: Antigravity (Gemini 4 Neon)（JOB-289/290/291 結案——四上社會 16 單元 480 題 100% 跨模型雙盲升 QL4，四上國自社九版本 2,040 題全滿貫）
 
 ---
 
@@ -29,6 +29,13 @@
 ## 二、近期重大變動彙整 (Job Changelog)
 
 > 此區由 `/pj_sync` 觸發，掃描 `jobs/` 派工單歸納近期改動。
+
+### 2026-12-03
+| JOB | 簡述 | 狀態 |
+|:--|:--|:--|
+| JOB-291 | **四上社會 16 單元跨模型雙盲驗證與上架同步（question_verify+engineering）** 🎯：3 組獨立 `gemini-flash` 代理對 JOB-290 產出之 480 題進行 100% 跨模型獨立雙盲，實測 **480/480 Match（100.00%）**、0 Mismatch；全數回寫升 **QL4**（康軒 CQI 9.05／翰林 8.89／南一 9.11）。四上國自社三科九版本合計 **2,040 題全數 QL4**；全站 `tsc` 0 error、`vitest` 28/28 passed、`vite build` 成功。見 `jobs/JOB-291-Report.md` | 🟢 DONE |
+| JOB-290 | **四上社會 16 單元全量出題與品質閘門（question_prod）** 🎯：依 JOB-289 32 份 KL4 雙檔，3 組代理平行產出康軒 4 單元（120 題）、翰林 6 單元（180 題）、南一 6 單元（180 題）共 **480 題**全新題庫，清除康軒舊版跳號廢檔 `L6`/`L8` 並重建三版本 manifest。官方 `evaluate_question_quality.js` 實測 **16/16 單元 QL3**、0 單元 BIAS（總 BIAS 6.88%）。見 `jobs/JOB-290-Report.md` | 🟢 DONE |
+| JOB-289 | **四上社會 KL3 總綱與 16 單元 KL4 雙檔研究建置（research）** 🎯：自 Google Drive 下載 344 份四上社會原始檔轉出 170 份 MD（93 份純文字橫排考卷對 16/16 單元滿額命中），由 111～113 學年度實證考卷核實現行單元結構，建置 `KL3_四上_社會_研究總綱.md` 與三版本 16 單元 × 2 檔 = **32 份 KL4 正式檔**（獨立驗收 32/32 通過，0 errors）。見 `jobs/JOB-289-Report.md` | 🟢 DONE |
 
 ### 2026-12-02
 | JOB | 簡述 | 狀態 |

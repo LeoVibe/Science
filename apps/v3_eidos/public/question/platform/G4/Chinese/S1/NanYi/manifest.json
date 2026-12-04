@@ -1,88 +1,119 @@
 {
-  "publisher": "NanYi",
+  "id": "G4_S1_CHI_NANYI",
+  "publisher": "NANYI",
   "grade": "G4",
   "semester": "S1",
-  "subject": "Chinese",
+  "subject": "CHI",
+  "last_updated": "2026-12-02 14:30",
+  "updated_by": "Antigravity (Gemini 4 Neon)",
   "items": [
     {
-      "id": "L10",
-      "title": "建築界的長頸鹿",
-      "file": "L10_建築界的長頸鹿.json",
-      "count": 1
-    },
-    {
-      "id": "L11",
-      "title": "美味的一堂課",
-      "file": "L11_美味的一堂課.json",
-      "count": 1
-    },
-    {
-      "id": "L12",
-      "title": "澎湖，我來了",
-      "file": "L12_澎湖，我來了.json",
-      "count": 1
-    },
-    {
       "id": "L1",
-      "title": "大自然的聲音",
-      "file": "L1_大自然的聲音.json",
-      "count": 1
+      "title": "窗口邊的臺灣欒樹",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L1.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.4
     },
     {
       "id": "L2",
-      "title": "阿里山看日出",
-      "file": "L2_阿里山看日出.json",
-      "count": 1
+      "title": "奶奶的排骨粥",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L2.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.73
     },
     {
       "id": "L3",
       "title": "充滿希望的五味屋",
-      "file": "L3_充滿希望的五味屋.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L3.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.93
     },
     {
       "id": "L4",
-      "title": "永遠的譚爸爸",
-      "file": "L4_永遠的譚爸爸.json",
-      "count": 1
+      "title": "玉山之歌",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L4.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.8
     },
     {
       "id": "L5",
-      "title": "讀書報告",
-      "file": "L5_讀書報告.json",
-      "count": 1
+      "title": "高舉臺灣之光",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L5.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.97
     },
     {
       "id": "L6",
-      "title": "身心手腦四合一",
-      "file": "L6_身心手腦四合一.json",
-      "count": 1
+      "title": "臺灣的驕傲",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L6.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.1
     },
     {
       "id": "L7",
-      "title": "一起來轉吧",
-      "file": "L7_一起來轉吧.json",
-      "count": 1
+      "title": "到此「藝」遊",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L7.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.98
     },
     {
       "id": "L8",
-      "title": "完璧歸趙",
-      "file": "L8_完璧歸趙.json",
-      "count": 1
+      "title": "四季的頭髮",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L8.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.98
     },
     {
       "id": "L9",
-      "title": "兩個和尚",
-      "file": "L9_兩個和尚.json",
-      "count": 1
+      "title": "阿白觀察記",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L9.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.03
+    },
+    {
+      "id": "L10",
+      "title": "老鼠嫁女兒",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L10.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.97
+    },
+    {
+      "id": "L11",
+      "title": "豆粥婆婆",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L11.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 9.03
+    },
+    {
+      "id": "L12",
+      "title": "戴斗笠的地藏",
+      "theme": "",
+      "file": "G4_S1_CHI_NANYI_L12.json",
+      "count": 30,
+      "blind_tested": 30,
+      "avg_cqi": 8.98
     }
-  ],
-  "moduleMetaData": {
-    "status": "enabled",
-    "quality": {
-      "depthScore": 9,
-      "accuracyScore": 9.5,
-      "isVerified": true
-    }
-  }
+  ]
 }

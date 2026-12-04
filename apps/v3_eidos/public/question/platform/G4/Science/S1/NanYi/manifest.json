@@ -1,40 +1,47 @@
 {
-  "publisher": "NanYi",
+  "id": "G4_S1_SCI_NANYI",
+  "publisher": "NANYI",
   "grade": "G4",
   "semester": "S1",
-  "subject": "Science",
+  "subject": "SCI",
+  "last_updated": "2026-12-02 15:21",
+  "updated_by": "Antigravity (Gemini 4 Neon)",
   "items": [
     {
       "id": "L1",
-      "title": "地球的夥伴-日月星辰",
-      "file": "L1_地球的夥伴-日月星辰.json",
-      "count": 1
+      "title": "月亮的秘密",
+      "theme": "",
+      "file": "G4_S1_SCI_NANYI_L1.json",
+      "count": 40,
+      "blind_tested": 40,
+      "avg_cqi": 9.18
     },
     {
       "id": "L2",
-      "title": "光的現象",
-      "file": "L2_光的現象.json",
-      "count": 1
+      "title": "水域環境與生物",
+      "theme": "",
+      "file": "G4_S1_SCI_NANYI_L2.json",
+      "count": 40,
+      "blind_tested": 40,
+      "avg_cqi": 9.18
     },
     {
       "id": "L3",
-      "title": "光的特性與應用",
-      "file": "L3_光的特性與應用.json",
-      "count": 1
+      "title": "奇妙的光現象",
+      "theme": "",
+      "file": "G4_S1_SCI_NANYI_L3.json",
+      "count": 40,
+      "blind_tested": 40,
+      "avg_cqi": 9.18
     },
     {
       "id": "L4",
-      "title": "神奇的電力",
-      "file": "L4_神奇的電力.json",
-      "count": 1
+      "title": "神奇的電力與能源",
+      "theme": "",
+      "file": "G4_S1_SCI_NANYI_L4.json",
+      "count": 40,
+      "blind_tested": 40,
+      "avg_cqi": 9.18
     }
-  ],
-  "moduleMetaData": {
-    "status": "enabled",
-    "quality": {
-      "depthScore": 9,
-      "accuracyScore": 9.5,
-      "isVerified": true
-    }
-  }
+  ]
 }

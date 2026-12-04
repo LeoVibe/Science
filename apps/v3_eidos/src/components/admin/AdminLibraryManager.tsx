@@ -53,7 +53,7 @@ const DEFAULT_CONFIG: LibraryConfig = {
       const semesters = Object.fromEntries(
         ([1, 2] as Semester[]).map((s) => {
           const sem = s as Semester;
-          const enabled = isDefaultGrade && sem === 2; // 預設開放 G3/G4/G5 下學期
+          const enabled = (isDefaultGrade && sem === 2) || (grade === 4 && sem === 1); // 預設開放 G3/G4/G5 下學期與 G4 上學期
           return [
             sem,
             {

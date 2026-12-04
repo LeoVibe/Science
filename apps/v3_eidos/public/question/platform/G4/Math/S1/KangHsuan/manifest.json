@@ -1,76 +1,114 @@
 {
-  "publisher": "KangHsuan",
+  "id": "G4_S1_MATH_KANGHSUAN",
+  "publisher": "KANGHSUAN",
   "grade": "G4",
   "semester": "S1",
-  "subject": "Math",
+  "subject": "MATH",
   "items": [
-    {
-      "id": "L10",
-      "title": "統計圖",
-      "file": "L10_統計圖.json",
-      "count": 1
-    },
     {
       "id": "L1",
       "title": "一億以內的數",
-      "file": "L1_一億以內的數.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_MATH_KANGHSUAN_L1.json",
+      "count": 5,
+      "blind_tested": 0,
+      "avg_cqi": 4.4,
+      "quality": "QL1"
     },
     {
       "id": "L2",
       "title": "整數的乘法",
-      "file": "L2_整數的乘法.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_MATH_KANGHSUAN_L2.json",
+      "count": 5,
+      "blind_tested": 0,
+      "avg_cqi": 4.2,
+      "quality": "QL1"
     },
     {
       "id": "L3",
       "title": "角度",
-      "file": "L3_角度.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_MATH_KANGHSUAN_L3.json",
+      "count": 5,
+      "blind_tested": 0,
+      "avg_cqi": 4,
+      "quality": "QL1"
     },
     {
       "id": "L4",
       "title": "整數的除法",
-      "file": "L4_整數的除法.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_MATH_KANGHSUAN_L4.json",
+      "count": 5,
+      "blind_tested": 0,
+      "avg_cqi": 4.2,
+      "quality": "QL1"
     },
     {
       "id": "L5",
       "title": "公里",
-      "file": "L5_公里.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_MATH_KANGHSUAN_L5.json",
+      "count": 5,
+      "blind_tested": 0,
+      "avg_cqi": 4,
+      "quality": "QL1"
     },
     {
       "id": "L6",
       "title": "三角形",
-      "file": "L6_三角形.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_MATH_KANGHSUAN_L6.json",
+      "count": 5,
+      "blind_tested": 0,
+      "avg_cqi": 4.6,
+      "quality": "QL1"
     },
     {
       "id": "L7",
       "title": "小數",
-      "file": "L7_小數.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_MATH_KANGHSUAN_L7.json",
+      "count": 5,
+      "blind_tested": 0,
+      "avg_cqi": 3.8,
+      "quality": "QL1"
     },
     {
       "id": "L8",
       "title": "整數四則計算",
-      "file": "L8_整數四則計算.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_MATH_KANGHSUAN_L8.json",
+      "count": 5,
+      "blind_tested": 0,
+      "avg_cqi": 4.4,
+      "quality": "QL1"
     },
     {
       "id": "L9",
       "title": "分數",
-      "file": "L9_分數.json",
-      "count": 1
+      "theme": "",
+      "file": "G4_S1_MATH_KANGHSUAN_L9.json",
+      "count": 5,
+      "blind_tested": 0,
+      "avg_cqi": 4.1,
+      "quality": "QL1"
+    },
+    {
+      "id": "L10",
+      "title": "統計圖",
+      "theme": "",
+      "file": "G4_S1_MATH_KANGHSUAN_L10.json",
+      "count": 5,
+      "blind_tested": 0,
+      "avg_cqi": 4.4,
+      "quality": "QL1"
     }
   ],
   "moduleMetaData": {
-    "status": "enabled",
-    "quality": {
-      "depthScore": 9,
-      "accuracyScore": 9.5,
-      "isVerified": true
-    }
+    "total_questions": 50,
+    "blind_tested": 0,
+    "last_updated": "2026-04-15T03:46:02.976Z"
   }
 }

@@ -22,8 +22,14 @@ const root = path.resolve(__dirname, '..');
 const srcBase = path.join(root, 'question', 'platform');
 const destBase = path.join(root, 'apps', 'v3_eidos', 'public', 'question', 'platform');
 
-const OPEN_GRADES = ['G3', 'G4', 'G5', 'G6'];
-const OPEN_SEMESTER = 'S2';
+// 與 scripts/generate_library_stats.js 的 OPEN_GRADE_SEMESTERS 對齊
+const OPEN_GRADE_SEMESTERS = [
+  ['G3', 'S2'],
+  ['G4', 'S1'],
+  ['G4', 'S2'],
+  ['G5', 'S2'],
+  ['G6', 'S2'],
+];
 
 let copied = 0;
 let deleted = 0;
@@ -69,10 +75,10 @@ function syncPublisherDir(srcDir, destDir) {
   }
 }
 
-function syncGrade(grade) {
+function syncGradeSemester(grade, semester) {
   const srcGradeDir = path.join(srcBase, grade);
   if (!fs.existsSync(srcGradeDir)) {
-    console.warn(`[sync] 略過 ${grade}：來源不存在`);
+    console.warn(`[sync] 略過 ${grade}_${semester}：來源不存在`);
     return;
   }
 
@@ -82,7 +88,7 @@ function syncGrade(grade) {
 
   for (const subject of subjects) {
     const srcSubjectDir = path.join(srcGradeDir, subject);
-    const semDir = path.join(srcSubjectDir, OPEN_SEMESTER);
+    const semDir = path.join(srcSubjectDir, semester);
     if (!fs.existsSync(semDir)) continue;
 
     const publishers = fs.readdirSync(semDir).filter(d => {
@@ -92,17 +98,17 @@ function syncGrade(grade) {
 
     for (const publisher of publishers) {
       const srcPubDir = path.join(semDir, publisher);
-      const destPubDir = path.join(destBase, grade, subject, OPEN_SEMESTER, publisher);
+      const destPubDir = path.join(destBase, grade, subject, semester, publisher);
       syncPublisherDir(srcPubDir, destPubDir);
     }
   }
 }
 
-console.log('[sync_v3_public_questions] 開始同步 G3-G6 → public/question/platform/');
+console.log('[sync_v3_public_questions] 開始同步開放年級學期 → public/question/platform/');
 
-for (const grade of OPEN_GRADES) {
-  console.log(`  同步 ${grade}...`);
-  syncGrade(grade);
+for (const [grade, semester] of OPEN_GRADE_SEMESTERS) {
+  console.log(`  同步 ${grade} ${semester}...`);
+  syncGradeSemester(grade, semester);
 }
 
 console.log(`[sync_v3_public_questions] 完成`);
